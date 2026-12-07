@@ -6,25 +6,24 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "187.52.45.179",
-      "server_port": 34812,
-      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
+      "server": "46.8.228.102",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
       "tls": {
         "enabled": true,
-        "server_name": "cz2.jetstoreapp.ru",
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
-          "short_id": "8643513c64b7f35e"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "7acacc2cc9d3"
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
       }
     },
     {
