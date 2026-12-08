@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 46.8.228.102
+  server: 31.57.106.35
   port: 443
   udp: true
   type: vless

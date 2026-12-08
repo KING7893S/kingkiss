@@ -49,51 +49,51 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-      "server": "196.196.149.13",
-      "server_port": 25661,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "drive-spain.peregrine-sub.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
-          "short_id": "515609a16c7e755d"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-      "server": "31.77.138.33",
+      "server": "193.168.197.68",
       "server_port": 443,
-      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
       "tls": {
         "enabled": true,
-        "server_name": "fl.global-cdn.org",
+        "server_name": "aiyawoqushangtoule.dpdns.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
+        "type": "ws",
+        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
+      "server": "da1c91t.es2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "da1c91t.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
+          "short_id": "495b02e4ce9bacd3"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-      "server": "84.32.154.0",
+      "server": "206.168.215.172",
       "server_port": 443,
       "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
       "tls": {
@@ -116,71 +116,22 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe",
-      "server": "31.57.26.96",
+      "server": "45.158.185.170",
       "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "uuid": "d7ab345b-c269-4add-812d-d63d6a6642df",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
+        "server_name": "pl3.omgcloud.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe",
-      "server": "185.186.78.15",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
+          "fingerprint": "edge"
+        },
+        "reality": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
+          "short_id": ""
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 08 - xiaohe",
-      "server": "t29.emnode.top",
-      "server_port": 3232,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
-      "tls": {
-        "enabled": true,
-        "server_name": "t29.emnode.top",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 09 - xiaohe",
-      "server": "t21.emnode.top",
-      "server_port": 8773,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
-      "tls": {
-        "enabled": true,
-        "server_name": "t21.emnode.top",
-        "insecure": true
       }
     },
     {
@@ -193,10 +144,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 08 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 09 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe"
       ]
     },
     {
@@ -208,10 +156,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 08 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 09 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
