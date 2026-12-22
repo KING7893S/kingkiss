@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - xiaohe
-  server: leviko-gr9798.shopingggg.ir
+  server: 82.47.179.25
   port: 52014
   udp: true
   type: vless
