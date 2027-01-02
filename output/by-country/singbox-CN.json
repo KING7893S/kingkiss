@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe",
-      "server": "107.174.178.50",
-      "server_port": 10093,
-      "method": "aes-128-gcm",
-      "password": "zbks5bFgbYeSpZyEQ6QY0Xiw"
+      "tag": "🇨🇳 CN 01 - xiaohe",
+      "server": "139.198.124.119",
+      "server_port": 30334,
+      "method": "chacha20-ietf-poly1305",
+      "password": "428774759975"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe"
+        "🇨🇳 CN 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe"
+        "🇨🇳 CN 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
